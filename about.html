@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | E-Library</title>
+  <link rel="stylesheet" href="about.css" />
+</head>
+<body>
+
+  <!-- SAME NAV STRUCTURE -->
+  <div class="navigation1" id="navigation1">
+    <div class="logo_div"><a href="index.html">
+      <img src="subject_photos/logo1.png" alt="Online Library Logo" class="logo">
+
+    </a></div>
+
+    <div class="container" id="container">
+      <div class="bar1"></div>
+      <div class="bar2"></div>
+      <div class="bar3"></div>
+    </div>
+
+    <div class="middle_div" id="middle_div">
+      <div><a href="index.html">Library</a></div>
+      <div><a href="quiz.html">Quiz</a></div>
+      <div><a href="about.html" class="active">About</a></div>
+    </div>
+  </div>
+
+  <!-- PAGE CONTENT -->
+  <main class="page-container">
+
+    <h1 class="page-title">About E-Library</h1>
+
+    <section class="info-box">
+      <h2>Our Mission</h2>
+      <p>
+        E-Library is built to help secondary school students access textbooks,
+        notes, and quizzes in one simple platform.
+      </p>
+    </section>
+
+    <section class="info-box">
+      <h2>What You Can Do</h2>
+      <ul>
+        <li>Browse textbooks and PDF notes</li>
+        <li>Take subject-based quizzes</li>
+        <li>Study without distractions</li>
+      </ul>
+    </section>
+
+    <section class="info-box">
+      <h2>Contact</h2>
+      <p>Yonas Endeg</p>
+      <p>Daniel Mekonnen</p>
+      <p>Kirubel Zewdu</p>
+      <p>Yeabsra Yibeltal</p>
+      <p>Nahom Haile</p>
+      <p>Ruth Assefa</p>
+      <p>Bezawit Tesema</p>
+      <p>Email: yonas9797@email.com</p>
+      <p>Location: Ethiopia</p>
+    </section>
+
+  </main>
+
+  <script src="hide_show.js"></script> <!-- Load hide_show.js first -->
+  <script> // Inline script to call hide_show after DOM is ready
+    const middle_div = document.getElementById("middle_div"); // Get middle_div
+    const container = document.getElementById("container"); // Get container
+    window.hide_show(middle_div, null, container); // Call hide_show, passing null for login_div as it doesn't exist on this page
+  </script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Preview</title>
+    <link rel="stylesheet" href="quiz_page.css">
+</head>
+
+<body>
+
+    <div class="navigation1" id="navigation1">
+        <div class="logo_div"><a href="index.html">
+            <img src="subject_photos/logo1.png" alt="Online Library Logo" class="logo">
+        </a></div>
+        <div class="container" id="container">
+            <div class="bar1"></div>
+            <div class="bar2"></div>
+            <div class="bar3"></div>
+        </div>
+        <div class="middle_div" id="middle_div">
+            <div><a href="index.html">Library</a></div>
+            <div><a href="quiz.html" class="active">Quiz</a></div> <!-- Active class for current page -->
+            <div><a href="about.html">About</a></div>
+
+        </div>
+
+
+    </div>
+    <div class="thewholebody">
+        <div id="book_detail" class="book_detail">
+             <div id="quiz_container"></div>
+        </div>
+    </div>
+    <script src="subject_quetions/physics.js"></script>
+    <script src="subject_quetions/maths.js"></script>
+    <script src="subject_quetions/chemistry.js"></script>
+    <script src="subject_quetions/biology.js"></script>
+    <script src="subject_quetions/his.js"></script>
+    <script src="subject_quetions/geo.js"></script>
+    <script src="subject_quetions/english.js"></script>
+    <script src="subject_quetions/eco.js"></script>
+    <script src="subject_quetions/citizen.js"></script>
+    <script src="subject_quetions/amharic.js"></script>
+    <script src="subject_quetions/agriculture.js"></script>
+    <script src="hide_show.js"></script>
+    <script> // Inline script to call hide_show after DOM is ready
+      const middle_div = document.getElementById("middle_div");
+      const container = document.getElementById("container");
+      window.hide_show(middle_div, null, container); // Pass null for login_div
+    </script>
+    <script src="quiz_page.js"></script> <!-- Main quiz logic -->
+
+</body>
+
+</html>
